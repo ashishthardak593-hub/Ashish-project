@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Edit Question</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+<div class="card">
+
+<h2>Edit Question</h2>
+
+<form method="POST">
+
+Subject:<br>
+<input type="text"
+name="subject"
+value="{{ question[1] }}">
+
+<br><br>
+
+Unit:<br>
+<input type="text"
+name="unit"
+value="{{ question[2] }}">
+
+<br><br>
+
+Difficulty:<br>
+<input type="text"
+name="difficulty"
+value="{{ question[3] }}">
+
+<br><br>
+
+Question:<br>
+<textarea name="question">{{ question[4] }}</textarea>
+
+<br><br>
+
+<button type="submit">
+Update Question
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

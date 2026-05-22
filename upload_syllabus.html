@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Upload Syllabus</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+<div class="card">
+
+<h2>Upload Syllabus</h2>
+
+<form method="POST" enctype="multipart/form-data">
+
+<input type="file" name="syllabus">
+
+<br><br>
+
+Difficulty:<br>
+
+<select name="difficulty">
+    <option>Easy</option>
+    <option>Medium</option>
+    <option>Hard</option>
+    <option>Mix</option>
+</select>
+
+<br><br>
+
+<button type="submit">
+Upload & Generate
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

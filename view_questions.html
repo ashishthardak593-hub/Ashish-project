@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>View Questions</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+<div class="card">
+
+<h2>Saved Questions</h2>
+
+<table border="1" align="center">
+
+<tr>
+    <th>ID</th>
+    <th>Subject</th>
+    <th>Unit</th>
+    <th>Difficulty</th>
+    <th>Question</th>
+    <th>Action</th>
+</tr>
+
+{% for q in questions %}
+
+<tr>
+    <td>{{ q[0] }}</td>
+    <td>{{ q[1] }}</td>
+    <td>{{ q[2] }}</td>
+    <td>{{ q[3] }}</td>
+    <td>{{ q[4] }}</td>
+
+    <td>
+    <a href="/edit/{{ q[0] }}">
+    <button>Edit</button>
+</a>
+
+<br><br>
+        <a href="/delete/{{ q[0] }}">
+            <button>Delete</button>
+        </a>
+    </td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+</body>
+</html>

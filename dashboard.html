@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Dashboard</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+<h1>⚡ AI Exam Generator</h1>
+
+<div class="dashboard-card">
+
+<h2>Admin Dashboard</h2>
+
+<a href="/add_question">
+<button>➕ Add Question</button>
+</a>
+
+<br><br>
+
+<a href="/view_questions">
+<button>📋 View Questions</button>
+</a>
+
+<br><br>
+
+<a href="/generate_paper">
+<button>⚙ Generate Paper</button>
+</a>
+
+<br><br>
+
+<a href="/upload_syllabus">
+<button>📚 Upload Syllabus</button>
+</a>
+<br><br>
+<a href="/download_pdf">
+<button>📄 Download PDF</button>
+</a>
+
+<br><br>
+
+<a href="/logout">
+<button>🚪 Logout</button>
+</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Generate Paper</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+<div class="card">
+
+<h2>Generate Question Paper</h2>
+
+<form method="POST">
+
+Subject:<br>
+<input type="text" name="subject"><br><br>
+
+Difficulty:<br>
+<select name="difficulty">
+    <option>Easy</option>
+    <option>Medium</option>
+    <option>Hard</option>
+</select>
+
+<br><br>
+
+Number of Questions:<br>
+<input type="number" name="count"><br><br>
+
+<button type="submit">
+Generate Paper
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

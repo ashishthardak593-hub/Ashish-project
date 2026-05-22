@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Question Paper</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+<div class="card">
+
+<h2>ABC College</h2>
+<h3>AI Exam Paper Generator</h3>
+
+<hr>
+
+<p><b>Subject:</b> {{ subject }}</p>
+<p><b>Time:</b> 3 Hours</p>
+<p><b>Max Marks:</b> 50</p>
+
+<hr>
+
+{% for q in questions %}
+
+<p>
+<b>{{ loop.index }}.</b>
+{{ q[0] }}
+</p>
+
+{% endfor %}
+
+<br><br>
+
+<p>
+Teacher Signature __________
+</p>
+
+</div>
+
+</body>
+</html>

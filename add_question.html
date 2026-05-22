@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Question</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Add Question</h2>
+
+<form method="POST">
+
+Subject:<br>
+<input type="text" name="subject"><br><br>
+
+Unit:<br>
+<input type="text" name="unit"><br><br>
+
+Difficulty:<br>
+<input type="text" name="difficulty"><br><br>
+
+Question:<br>
+<textarea name="question"></textarea><br><br>
+
+<button type="submit">Save Question</button>
+
+</form>
+
+</body>
+</html>	
